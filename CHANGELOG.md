@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   and any FastMCP deprecation warning now fails the suite.
 - The image sets `FASTMCP_CHECK_FOR_UPDATES=off`, so the server no longer asks
   pypi.org for FastMCP's latest version on every start.
+- The `health` tool's description no longer shows its Returns block or its
+  "Idempotent. Example" paragraph to clients:
+  FastMCP 4 parses a no-argument tool's docstring the way it already parsed tools
+  with arguments. Release parity declared the difference against 0.2.2 (#123).
 
 ### Fixed
 
