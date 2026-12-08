@@ -62,9 +62,6 @@ mcp_phish = ["py.typed"]
 # ---------------------------------------------------------------------------
 
 [tool.pytest.ini_options]
-# src on the path without an install, so assertion-guard collects the merge base
-# against its own source in a separate worktree. CI's install still works alongside.
-pythonpath = ["src"]
 minversion = "8.0"
 addopts = [
     "-ra",
