@@ -1,9 +1,9 @@
-fastmcp==4.2.6
+fastmcp==4.2.7
 httpx==0.29.0
-uvicorn==0.55.0
+uvicorn==0.56.0
 python-dotenv==1.2.4
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 aiosqlite==0.22.1
 asyncpg>=0.29
 
