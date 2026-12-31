@@ -1,7 +1,7 @@
-fastmcp==4.2.10
+fastmcp==4.2.11
 httpx==0.29.0
 uvicorn==0.58.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pydantic==2.14.4
 pydantic-settings==2.16.4
 aiosqlite==0.22.1
@@ -12,4 +12,4 @@ pyjwt==2.15.1          # CVE-2026-48526 (auth bypass)
 joserfc==1.8.0         # CVE-2026-49852 (HMAC empty-key)
 python-multipart==0.0.37  # CVE-2026-53539
 cryptography==51.0.1   # GHSA-537c (OpenSSL in wheels)
-mcp==2.4.0             # CVE-2026-52869, CVE-2026-52870 (fixed 1.27.2), CVE-2026-59950 (fixed 1.28.1); 2.x is what fastmcp 4 requires
+mcp==2.4.1             # CVE-2026-52869, CVE-2026-52870 (fixed 1.27.2), CVE-2026-59950 (fixed 1.28.1); 2.x is what fastmcp 4 requires
