@@ -20,7 +20,7 @@
 # asserts the built image's Python minor version (see the build-image job in
 # .github/workflows/ci.yml), so that failure mode is loud rather than silent.
 # If Dependabot proposes a FROM line whose tag is not 3.13, close the PR.
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS builder
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f AS builder
 
 WORKDIR /build
 
@@ -41,7 +41,7 @@ RUN pip install --no-cache-dir --target /wheels --no-deps .
 # Runtime stage: slim image with only the installed package + UID 1000 user.
 # ---------------------------------------------------------------------------
 # Same pin as the builder stage. Keep both stages on the identical tag+digest.
-FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS runtime
+FROM python:3.13-slim@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f AS runtime
 
 # FASTMCP_CHECK_FOR_UPDATES=off: FastMCP 4 asks pypi.org for its latest version
 # on every start (the startup banner's update check). Nothing in the container
